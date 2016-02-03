@@ -1,4 +1,4 @@
-*Open DELTA*
+**Open DELTA**
 
 A port of the DELTA – DEscription Language for TAxonomy suite of applications into Java.
 
