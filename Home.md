@@ -7,3 +7,7 @@ This development is being funded by the Atlas of Living Australia. The Atlas of 
 This software is substantially derived from the DELTA software authored by M.J Dallwitz, T.A. Paine and E.J Zurcher.
 
 It includes icons from the Silk Icons set.
+
+Version 1.0.2 now available!
+
+Downloads of Open DELTA are available from: http://downloads.ala.org.au/
