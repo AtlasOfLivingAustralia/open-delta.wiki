@@ -52,8 +52,13 @@ on earlier versions of Windows.
 
 ### N.B The Mac OS distribution isn't working in Mac OS 10.12+ due to App Translocation. See: https://github.com/AtlasOfLivingAustralia/open-delta/issues/254 for information.
 As a workaround, you can run the scripts directly from the terminal using:
-```/Applications/Open Delta/Delta Editor.app/Contents/MacOS/DeltaEditor.sh```
-```/Applications/Open Delta/Intkey.app/Contents/MacOS/Intkey.sh```
+```
+/Applications/Open Delta/Delta Editor.app/Contents/MacOS/DeltaEditor.sh
+```
+
+```
+/Applications/Open Delta/Intkey.app/Contents/MacOS/Intkey.sh
+```
 
 ## Other Platforms
 You must have a Java 6 or 7 runtime environment installed on your computer.
