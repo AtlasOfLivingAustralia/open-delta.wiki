@@ -16,11 +16,11 @@ Currently we distribute the Open DELTA software as either a .zip/.tar.gz archive
 
 ## Windows
 
-### If you have a Java 6 or 7 runtime environment installed
+### If you have a Java 7 or 8 runtime environment installed
 
   1. Download and run http://downloads.ala.org.au/p/Open%20DELTA/open-delta-1.02-Installer-NOJRE.exe
 
-### If you do not have a Java 6 or 7 runtime environment installed or do not know if you have a Java 6 or 7 runtime installed
+### If you do not have a Java 7 or 8 runtime environment installed or do not know if you have a Java 7 or 8 runtime installed
 
   1. Download and run http://downloads.ala.org.au/p/Open%20DELTA/open-delta-1.02-Installer.exe
 
