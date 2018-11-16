@@ -61,7 +61,7 @@ As a workaround, you can run the scripts directly from the terminal using:
 ```
 
 ## Other Platforms
-You must have a Java 6 or 7 runtime environment installed on your computer.
+You must have a Java 7 or 8 runtime environment installed on your computer.
 
   1. Download either http://downloads.ala.org.au/p/Open%20DELTA/open-delta-1.02-bin.zip or http://downloads.ala.org.au/p/Open%20DELTA/open-delta-1.02-bin.tar.gz to your computer.
   1. Open a terminal and navigate to the directory you downloaded the archive to.
